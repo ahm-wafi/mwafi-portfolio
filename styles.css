@@ -133,6 +133,24 @@ svg {
     margin-top: 0.5rem;
 }
 
+.resume-link {
+    display: inline-block;
+    margin-top: 1.25rem;
+    padding: 0.5rem 1.125rem;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    color: var(--accent);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.5;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.resume-link:hover {
+    background-color: var(--accent);
+    color: var(--ink);
+}
+
 .nav {
     display: none;
 }
@@ -389,6 +407,12 @@ svg {
 .skills dt {
     color: var(--text);
     font-weight: 500;
+}
+
+/* ---------- Education ---------- */
+.credentials {
+    display: grid;
+    gap: 1.25rem;
 }
 
 /* ---------- Footer ---------- */
