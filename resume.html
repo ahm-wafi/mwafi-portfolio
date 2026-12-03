@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Wafiyulloh | Resume</title>
+    <meta name="description" content="Resume of Muhammad Wafiyulloh, software engineer in Jakarta with remote experience at companies in Japan and South Korea.">
+    <link rel="canonical" href="https://ahm-wafi.github.io/mwafi-portfolio/resume.html">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600&display=swap">
+    <style>
+        :root {
+            --ink: #0f172a;
+            --text: #1e293b;
+            --muted: #475569;
+            --rule: #cbd5e1;
+            --accent: #4f46e5;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        * {
+            margin: 0;
+        }
+
+        html {
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            background-color: #e2e8f0;
+            color: var(--text);
+            font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            font-size: 9.5pt;
+            line-height: 1.4;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        ul {
+            padding: 0;
+            list-style: none;
+        }
+
+        /* ---------- Screen toolbar ---------- */
+        .toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 1rem 0;
+            font-size: 0.9375rem;
+        }
+
+        .toolbar a {
+            color: var(--ink);
+            font-weight: 500;
+        }
+
+        .toolbar button {
+            padding: 0.5rem 1rem;
+            border: 0;
+            border-radius: 999px;
+            background-color: var(--ink);
+            color: #fff;
+            font: inherit;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .toolbar button:hover {
+            background-color: var(--accent);
+        }
+
+        /* ---------- Page ---------- */
+        .page {
+            width: 8.5in;
+            min-height: 11in;
+            margin: 0 auto 2rem;
+            padding: 0.5in;
+            background-color: #fff;
+            box-shadow: 0 1px 3px rgb(15 23 42 / 0.15);
+        }
+
+        .name {
+            color: var(--ink);
+            font-family: "Poppins", system-ui, sans-serif;
+            font-size: 20pt;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            line-height: 1.15;
+        }
+
+        .headline {
+            margin-top: 2pt;
+            color: var(--ink);
+            font-size: 11pt;
+            font-weight: 500;
+        }
+
+        .contact {
+            margin-top: 4pt;
+            color: var(--muted);
+        }
+
+        .contact + .contact {
+            margin-top: 0;
+        }
+
+        .contact a {
+            white-space: nowrap;
+        }
+
+        .summary {
+            margin-top: 8pt;
+        }
+
+        section {
+            margin-top: 11pt;
+        }
+
+        h2 {
+            margin-bottom: 5pt;
+            padding-bottom: 2pt;
+            border-bottom: 1px solid var(--rule);
+            color: var(--ink);
+            font-family: "Poppins", system-ui, sans-serif;
+            font-size: 10.5pt;
+            font-weight: 600;
+        }
+
+        .item + .item {
+            margin-top: 7pt;
+        }
+
+        .item-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 12pt;
+        }
+
+        h3 {
+            color: var(--ink);
+            font-size: 9.75pt;
+            font-weight: 600;
+        }
+
+        .dates {
+            color: var(--muted);
+            white-space: nowrap;
+        }
+
+        .org {
+            color: var(--muted);
+        }
+
+        .points {
+            margin-top: 2pt;
+        }
+
+        .points li {
+            position: relative;
+            padding-left: 10pt;
+        }
+
+        .points li + li {
+            margin-top: 1pt;
+        }
+
+        .points li::before {
+            content: "•";
+            position: absolute;
+            left: 1pt;
+            color: var(--muted);
+        }
+
+        .tech {
+            margin-top: 2pt;
+            color: var(--muted);
+        }
+
+        .label {
+            color: var(--ink);
+            font-weight: 500;
+        }
+
+        .rows div {
+            display: grid;
+            grid-template-columns: 96pt minmax(0, 1fr);
+            gap: 8pt;
+        }
+
+        .rows div + div {
+            margin-top: 2pt;
+        }
+
+        /* ---------- Narrow screens ---------- */
+        @media screen and (max-width: 8.9in) {
+            body {
+                background-color: #fff;
+            }
+
+            .toolbar {
+                padding: 1rem 1.25rem 0;
+            }
+
+            .page {
+                width: auto;
+                min-height: 0;
+                padding: 1.25rem;
+                box-shadow: none;
+            }
+
+            .item-head {
+                flex-wrap: wrap;
+                gap: 0 12pt;
+            }
+
+            .rows div {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 0;
+            }
+        }
+
+        /* ---------- Print and PDF ---------- */
+        @page {
+            size: letter;
+            margin: 0.5in;
+        }
+
+        @media print {
+            body {
+                background-color: #fff;
+            }
+
+            .toolbar {
+                display: none;
+            }
+
+            .page {
+                width: auto;
+                min-height: 0;
+                margin: 0;
+                padding: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="toolbar" aria-label="Resume actions">
+        <a href="./">Back to portfolio</a>
+        <button type="button" onclick="window.print()">Print or save as PDF</button>
+    </nav>
+
+    <main class="page">
+        <header>
+            <h1 class="name">Muhammad Wafiyulloh</h1>
+            <p class="headline">Software Engineer</p>
+            <p class="contact">Jakarta, Indonesia (UTC+7) | <a href="mailto:mwafiyulloh@gmail.com">mwafiyulloh@gmail.com</a></p>
+            <p class="contact"><a href="https://www.linkedin.com/in/mwafiyulloh">linkedin.com/in/mwafiyulloh</a> | <a href="https://github.com/ahm-wafi">github.com/ahm-wafi</a> | <a href="https://ahm-wafi.github.io/mwafi-portfolio/">ahm-wafi.github.io/mwafi-portfolio</a></p>
+        </header>
+
+        <p class="summary">Software engineer with remote experience building ERP, CRM, and procurement features for companies in Japan and South Korea. Works mostly on the backend in Python, Java, and TypeScript, with some React and Go.</p>
+
+        <section aria-labelledby="experience-title">
+            <h2 id="experience-title">Experience</h2>
+
+            <div class="item">
+                <div class="item-head">
+                    <h3>Assistant Software Engineer</h3>
+                    <p class="dates">Apr 2026 – Present</p>
+                </div>
+                <p class="org">PT HiThink Technology Indonesia, Jakarta, Indonesia</p>
+                <ul class="points">
+                    <li>Cut an internal assessment form's save time from about a minute by replacing N+1 per-row queries with bulk inserts and deletes in a TypeScript ORM.</li>
+                    <li>Compare legacy Seasar2 code with MyBatis code and write SQL to client designs for Japanese enterprise clients.</li>
+                    <li>Automate enterprise web app test flows with Selenium and Java, verifying page navigation with prepared inputs.</li>
+                    <li>Test IE and Edge compatibility for Japanese clients, documenting UI differences and bug reports in Japanese.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-head">
+                    <h3>Software Engineer</h3>
+                    <p class="dates">Sep 2024 – Dec 2025</p>
+                </div>
+                <p class="org">Sanka, Tokyo, Japan (remote)</p>
+                <ul class="points">
+                    <li>Built a permission control system that restricts staff user activity across ERP objects.</li>
+                    <li>Built CSV import/export and HubSpot and Salesforce sync, and extended a HubSpot CRM card integration.</li>
+                    <li>Owned the Attendance and Employees objects, resolving issues with attendance time entries.</li>
+                    <li>Built an Instagram post preview drawer that lets users review posts before publishing.</li>
+                </ul>
+                <p class="tech"><span class="label">Tech:</span> Python, Django REST Framework, PostgreSQL, HubSpot, Salesforce</p>
+            </div>
+
+            <div class="item">
+                <div class="item-head">
+                    <h3>Java Developer Intern</h3>
+                    <p class="dates">Nov 2023 – Jan 2024</p>
+                </div>
+                <p class="org">EZMedicom, Seoul, South Korea (remote)</p>
+                <ul class="points">
+                    <li>Built purchase order, quotation, and to-do pages for transactions between operators, suppliers, and buyers.</li>
+                </ul>
+                <p class="tech"><span class="label">Tech:</span> Java, Spring, JSP, React, Oracle Database</p>
+            </div>
+
+            <div class="item">
+                <div class="item-head">
+                    <h3>Apprentice</h3>
+                    <p class="dates">Aug 2022 – Dec 2022</p>
+                </div>
+                <p class="org">PT Sintesis Komunikasi Indonesia, Jakarta, Indonesia</p>
+                <ul class="points">
+                    <li>Trained a YOLOv5s face mask detection model and served it to a web app through backend APIs (PyTorch).</li>
+                </ul>
+            </div>
+        </section>
+
+        <section aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+
+            <div class="item">
+                <div class="item-head">
+                    <h3>Task Scheduler (in progress)</h3>
+                    <p class="dates"><a href="https://github.com/ahm-wafi/TaskScheduler">github.com/ahm-wafi/TaskScheduler</a></p>
+                </div>
+                <p>Scheduling app with workspaces, events, and a focus timer. Go (Gin) API with JWT auth, PostgreSQL, and React.</p>
+            </div>
+        </section>
+
+        <section aria-labelledby="education-title">
+            <h2 id="education-title">Education</h2>
+
+            <div class="item">
+                <div class="item-head">
+                    <h3>Universitas Indonesia, Bachelor of Computer Engineering</h3>
+                    <p class="dates">2019 – 2023</p>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="item-head">
+                    <h3>Bangkit Academy 2022 (Google, Tokopedia, Gojek, Traveloka), Machine Learning path</h3>
+                    <p class="dates">Feb 2022 – Jul 2022</p>
+                </div>
+                <p>Capstone: InceptionV3 clothing classifier, 89% accuracy on 5,106 images, deployed to Android with TFLite.</p>
+            </div>
+        </section>
+
+        <section aria-labelledby="skills-title">
+            <h2 id="skills-title">Skills</h2>
+            <div class="rows">
+                <div><p class="label">Programming</p><p>Python, Java, JavaScript, TypeScript, Go, SQL</p></div>
+                <div><p class="label">Frameworks</p><p>Django REST Framework, Spring, MyBatis, React, Node.js, Express, Gin</p></div>
+                <div><p class="label">Databases</p><p>PostgreSQL, MongoDB, Oracle Database</p></div>
+                <div><p class="label">Tools</p><p>Git, Selenium, HubSpot, Salesforce, Alibaba Cloud, TensorFlow, PyTorch</p></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
