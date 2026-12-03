@@ -332,6 +332,23 @@ svg {
     margin-top: 0.5rem;
 }
 
+.entry-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin-top: 0.75rem;
+    font-size: 0.875rem;
+}
+
+/* Sits above the row's stretched link so these links stay clickable. */
+.entry-links a {
+    position: relative;
+    z-index: 1;
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 0.25em;
+}
+
 .more {
     margin-top: 0.25rem;
 }
@@ -471,7 +488,7 @@ svg {
         justify-content: space-between;
         height: 100vh;
         height: 100dvh;
-        padding-block: clamp(3rem, 12vh, 6rem);
+        padding-block: clamp(2.5rem, 10vh, 6rem);
     }
 
     .nav {
@@ -508,7 +525,7 @@ svg {
     }
 
     .content {
-        padding-top: clamp(3rem, 12vh, 6rem);
+        padding-top: clamp(2.5rem, 10vh, 6rem);
     }
 
     .section {
